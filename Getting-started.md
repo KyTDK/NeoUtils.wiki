@@ -4,15 +4,15 @@ For the main class of your spigot project, you will need to do some reconfigurin
 
 2. Ensure you replace your onEnable and onDisable with the onPluginEnable and onPluginDisable
 
-`
+
+```java
 public final class main extends NeoUtils {
-    @Override    
+@Override    
     public void onPluginEnable() {
-    // On plugin startup
+        // On plugin startup
     }
-    @Override
+@Override
     public void onPluginDisable() {
         // Plugin shutdown logic
     }
 }
-`
