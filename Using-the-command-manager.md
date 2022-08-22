@@ -105,7 +105,8 @@ public class EasyHelpCommand extends Command {
     public Map<String, List<String>> mapSuggestions() {
         return null;
     }
-}`
+}
+```
 
 Registering command via commandBuilder
 ```java
@@ -141,3 +142,4 @@ public class RegisterCommands {
                 .register();
     }
 }
+```
