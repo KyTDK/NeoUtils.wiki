@@ -1,5 +1,5 @@
 The version manager enables developers to easily assign either NMS classes or classes using volatile code that doesn't work on all versions of spigot.
-First, you must create your version modules, this could either be for all versions from version 1.8 up to the latest mc version. This other option is to use NeoUtils legacy option, where a rule is set on which version to serve.
+First, you must create your version modules, this could either be for all versions from version 1.8 up to the latest mc version.
 
 After creating your modules, you may choose to use the legacy option.
 ```java
