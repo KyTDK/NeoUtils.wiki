@@ -15,7 +15,7 @@ newPage.setItem(
     getSize() - 9,
     new InventoryItem.InventoryItemBuilder(
     () -> ItemUtil.createItem(button, ChatColor.GREEN + "Left"))
-    .setAction((event) -> new OpenInventory(pages.get(pages.size() - 2), ClickType.RIGHT).action(event))//Leave second parameter out for all click types
+    .setAction((event) -> new OpenInventory(pages.get(pages.size() - 2)).action(event), ClickType.RIGHT)//Leave second parameter out for all click types
     .setType(InventoryItemType.NAVIGATION)//Setting type is not required, and is rarely used
     .build());
 ```
