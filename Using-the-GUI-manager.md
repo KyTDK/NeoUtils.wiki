@@ -13,14 +13,13 @@ Customizing the InventoryGUI
 ```java
 newPage.setItem(
     getSize() - 9,
-    new InventoryItem(
-    () -> ItemUtil.createItem(button, ChatColor.GREEN + "Left"),
-    (event) -> new OpenInventory(this).action(event),
-    null));
+    new InventoryItem.InventoryItemBuilder(
+    () -> ItemUtil.createItem(button, ChatColor.GREEN + "Left"))
+    .setAction((event) -> new OpenInventory(pages.get(pages.size() - 2), ClickType.RIGHT).action(event))//Leave second parameter out for all click types
+    .setType(InventoryItemType.NAVIGATION)//Setting type is not required, and is rarely used
+    .build());
 ```
 Setting an item requires the index unless you use `addItem` and `InventoryItem`.
-InventoryItem has three parameters respectively:
+InventoryItem has one required parameter:
 * An item, lambda is used to allow for item updates
-* An action
-* Item type, don't worry about this, 99% of the time using null will do.
 To update an inventory use `inventoryGUI.update()`
